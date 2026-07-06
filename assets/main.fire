@@ -303,7 +303,7 @@
       "__id__": 5
     },
     "_enabled": true,
-    "mode": "lose",
+    "mode": "win",
     "bundleName": "fish-game",
     "_id": "c5A/6rL0tGEKp6dhgiVdeZ"
   },
